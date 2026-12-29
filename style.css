@@ -97,3 +97,7 @@ footer a { display: inline-flex; align-items: center; gap: .5rem; margin-block: 
   main a:hover img, main a:focus-visible img { scale: 1.04; }
   footer a:hover { translate: 0 -3px; }
 }
+.mocks { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1rem; }
+.mocks figure:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
+.mocks figure img { aspect-ratio: 4/3; height: auto; padding: 0; object-fit: cover; }
+@media (max-width: 700px) { .mocks { grid-template-columns: 1fr; } }
