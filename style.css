@@ -1,0 +1,18 @@
+:root { --bg:#eef2ff; --text:#14183a; --blue:#2b39d1; --yellow:#ffd84a; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--bg); color: var(--text); font: 1.1rem/1.6 'Bricolage Grotesque', sans-serif; }
+a { color: inherit; text-underline-offset: 4px; }
+a:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+nav { background: var(--blue); color: #fff; display: flex; gap: 1.5rem; padding: 1rem 6vw; }
+header { background: var(--blue); color: #fff; padding: 12vh 6vw 10vh; border-bottom: 14px solid var(--yellow); }
+h1 { font-size: clamp(2.5rem, 10vw, 7rem); line-height: 1; margin-bottom: 1.5rem; overflow-wrap: anywhere; }
+header p { max-width: 34rem; }
+main { padding: 0 6vw; }
+section { display: grid; grid-template-columns: 1fr 2fr; gap: 1.5rem; padding: 4rem 0; border-bottom: 2px solid var(--text); }
+section:last-child { border: 0; }
+h2 { font-size: 2rem; line-height: 1.2; }
+ul { list-style: none; }
+li { margin-bottom: 2rem; }
+p { max-width: 38rem; overflow-wrap: anywhere; }
+@media (max-width: 650px) { section { grid-template-columns: 1fr; } }
