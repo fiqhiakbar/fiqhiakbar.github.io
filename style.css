@@ -82,3 +82,18 @@ footer a { display: inline-flex; align-items: center; gap: .5rem; margin-block: 
   .phones, .feed, .posters { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
   .wide { grid-template-columns: 1fr; }
 }
+/* animation */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes rise { from { opacity: 0; translate: 0 30px; } }
+  header .card { animation: rise .8s ease both; }
+  header h1 { animation: rise .8s .2s ease both; }
+  header .pills { animation: rise .8s .4s ease both; }
+  @supports (animation-timeline: view()) {
+    main h2, main h3, main figure, .phones a, .feed a, .posters a, .wide a, .slides a, .skills div {
+      animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 35%;
+    }
+  }
+  main a img, .btn, footer a { transition: scale .25s ease, translate .25s ease; }
+  main a:hover img, main a:focus-visible img { scale: 1.04; }
+  footer a:hover { translate: 0 -3px; }
+}
