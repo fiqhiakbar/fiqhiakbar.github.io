@@ -1,22 +1,36 @@
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html { scroll-behavior: smooth; }
-body { background: #f3f5ee; color: #17251c; font: 1.05rem/1.6 'Bricolage Grotesque', sans-serif; }
+body { background: #e9e6df; color: #141414; font: 1.05rem/1.5 'Bricolage Grotesque', sans-serif; }
+img { max-width: 100%; display: block; }
 a { color: inherit; }
-a:focus-visible { outline: 3px solid #ff6a3d; outline-offset: 3px; }
-nav, header, footer { background: #1d3b2a; color: #f3f5ee; }
-nav { display: flex; flex-wrap: wrap; gap: 1.5rem; padding: 1.2rem 6vw; }
-header { display: grid; grid-template-columns: 3fr 2fr; gap: 2rem; align-items: end; padding: 3rem 6vw 0; }
-header div { align-self: center; padding-bottom: 3rem; }
-header img { width: 100%; max-height: 80vh; object-fit: contain; object-position: bottom; display: block; }
-h1 { font-size: clamp(2.6rem, 7vw, 6rem); line-height: 1; margin-bottom: 1rem; }
-.btn { display: inline-block; margin-top: 1.5rem; background: #ff6a3d; color: #17251c; padding: .8rem 1.4rem; text-decoration: none; font-weight: 700; }
-main { padding: 0 6vw; }
-section { padding: 4rem 0 1rem; }
-h2 { font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.15; margin-bottom: 1.5rem; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1.5rem; }
-figure img { width: 100%; aspect-ratio: 4/5; object-fit: contain; background: #e2e7da; display: block; }
-.uiux img { padding: 1rem; }
-figcaption { margin-top: .5rem; }
-footer { margin-top: 4rem; padding: 4rem 6vw; }
-footer a { display: inline-block; margin-right: 1.5rem; font-size: 1.3rem; }
-@media (max-width: 650px) { header { grid-template-columns: 1fr; } header div { padding-bottom: 0; } }
+a:focus-visible { outline: 3px solid #2438e8; outline-offset: 3px; }
+nav, header, main, footer { width: min(1100px, 100% - 2rem); margin-inline: auto; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.5rem; padding: 1.2rem 0; }
+.card { background: #2438e8; color: #fff; border-radius: 28px; overflow: hidden; position: relative; }
+.big { font-size: clamp(3rem, 17vw, 12rem); font-weight: 700; line-height: 1; text-align: center; padding-top: 1rem; }
+.card img { height: clamp(300px, 55vw, 560px); margin: -5vw auto 0; object-fit: contain; object-position: bottom; position: relative; }
+.info { background: #141414; padding: 1.5rem; text-align: center; position: relative; }
+h1 { font-size: clamp(1.7rem, 4.5vw, 3rem); line-height: 1.15; }
+.btn { display: inline-block; margin-top: 1rem; background: #ffd53d; color: #141414; padding: .7rem 1.4rem; border-radius: 99px; text-decoration: none; font-weight: 700; }
+section { padding-top: 4rem; }
+h2 { font-size: clamp(1.7rem, 4vw, 2.6rem); line-height: 1.2; margin-bottom: 1.2rem; }
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; align-items: start; }
+figure { background: #fff; border-radius: 18px; padding: .7rem; }
+figure img { width: 100%; aspect-ratio: 4/5; object-fit: contain; background: #f1f1f1; border-radius: 12px; }
+.sosmed img, .logo img { aspect-ratio: 1; }
+.uiux figure:last-child { grid-column: 1 / -1; }
+.uiux figure:last-child img { aspect-ratio: auto; }
+.uiux { grid-template-columns: repeat(4, 1fr); }
+.uiux img { aspect-ratio: 9/16; object-position: top; }
+.logo { grid-template-columns: repeat(6, 1fr); }
+.logo figure { grid-column: span 2; }
+.logo figure:nth-child(n+4) { grid-column: span 3; }
+figcaption { padding: .6rem .3rem 0; }
+footer { background: #141414; color: #fff; border-radius: 28px; margin-block: 4rem 1rem; padding: 2.5rem 1.5rem; text-align: center; }
+footer a { display: inline-block; margin: 0 .7rem; }
+@media (max-width: 700px) {
+  .grid, .uiux { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+  .logo figure, .logo figure:nth-child(n+4) { grid-column: auto; }
+  .logo figure:last-child { grid-column: 1 / -1; }
+  figure { padding: .4rem; font-size: .9rem; }
+}
