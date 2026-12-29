@@ -63,3 +63,8 @@ header .card { max-width: none; }
 header .card { width: 100%; margin: 0; }
 .card img { padding-bottom: 3rem; }
 @media (max-width: 700px) { .sosmed figure img { aspect-ratio: 4/5; } }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.skills div { border: 1px solid #333846; border-radius: 18px; padding: 1.2rem; }
+.desc { max-width: 40rem; margin-bottom: 1.2rem; }
+.slides { display: grid; gap: 1rem; }
+.slides img { width: 100%; border-radius: 16px; }
