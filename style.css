@@ -68,3 +68,17 @@ header .card { width: 100%; margin: 0; }
 .desc { max-width: 40rem; margin-bottom: 1.2rem; }
 .slides { display: grid; gap: 1rem; }
 .slides img { width: 100%; border-radius: 16px; }
+.proj-title { margin: 2rem 0 .8rem; font-size: 1.3rem; }
+.phones, .feed, .posters, .wide { display: grid; gap: 1rem; align-items: start; }
+.phones, .feed { grid-template-columns: repeat(4, 1fr); }
+.posters { grid-template-columns: repeat(3, 1fr); }
+.wide { grid-template-columns: repeat(2, 1fr); }
+.phones img, .feed img, .posters img, .wide img { width: 100%; border-radius: 12px; object-fit: contain; }
+.phones img { aspect-ratio: 9/16; object-position: top; background: #171a22; }
+.feed img { aspect-ratio: 1; background: #171a22; }
+.posters img { aspect-ratio: 2/3; background: #171a22; }
+footer a { display: inline-flex; align-items: center; gap: .5rem; margin-block: .4rem; }
+@media (max-width: 700px) {
+  .phones, .feed, .posters { grid-template-columns: repeat(2, 1fr); gap: .7rem; }
+  .wide { grid-template-columns: 1fr; }
+}
