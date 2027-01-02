@@ -101,3 +101,5 @@ footer a { display: inline-flex; align-items: center; gap: .5rem; margin-block: 
 .mocks figure:first-child:nth-last-child(odd) { grid-column: 1 / -1; }
 .mocks figure img { aspect-ratio: 4/3; height: auto; padding: 0; object-fit: cover; }
 @media (max-width: 700px) { .mocks { grid-template-columns: 1fr; } }
+.deck { display: grid; gap: 1rem; }
+.deck img { width: 100%; border-radius: 14px; }
